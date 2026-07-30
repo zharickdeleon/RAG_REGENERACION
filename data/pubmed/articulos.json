@@ -1,0 +1,149 @@
+[
+    {
+        "pmid": "42494418",
+        "titulo": "Bioengineering DNA-based hydrogels for regenerative medicine: A review of programmable design, chemical synthesis and therapeutic potential.",
+        "abstract": "DNA hydrogels have emerged as a transformative class of intelligent biomaterials for regenerative medicine, leveraging the unique programmability, precise molecular recognition, and excellent biocompatibility. Although substantial progress has been made in the development of DNA hydrogels for biomedical applications, a comprehensive understanding about how construction strategies govern physicochemical properties, biological functions, and regenerative medicine remains fragmented. This review systematically examines the molecular design principles, construction strategies, and advanced functionalities of DNA hydrogels, with a focus on their translation into tissue engineering and clinical applications. Physicochemical and biological properties are discussed to underpin their performance. The diverse biomedical applications are further highlighted, particularly for their regenerative potential in repairing bone, cartilage, cardiovascular, skin, and neural tissues. Additionally, they play a crucial role in tumor therapy and the regeneration of tumor-resected tissues. This review may provide a rational framework to guide the development of DNA hydrogels toward precisely regenerative medicine and personalized therapies.",
+        "autores": [
+            "Xu S",
+            "Lee EB",
+            "Shen Y",
+            "Wang Y",
+            "Zhang X"
+        ],
+        "journal": "Materials today. Bio"
+    },
+    {
+        "pmid": "42493143",
+        "titulo": "Chitosan-ibuprofen conjugate-based short-fiber reinforced scaffold with sustained immunomodulation for meniscus regeneration.",
+        "abstract": "Meniscus regeneration remains challenging due to insufficient mechanical support and complex inflammatory microenvironment. We developed a mechanically stable, immunomodulatory composite short-fiber scaffold, CSI-PE, for functional meniscus repair. The scaffold was engineered by incorporating homogenized poly-L-lactic acid (PLLA)/decellularized meniscus extracellular matrix (dmECM) short fibers (designated as PE fibers for PLLA/dmECM) into a chitosan-ibuprofen (CS-IBU) conjugate matrix, followed by glutaraldehyde cross-linking and lysine modification. CSI-PE exhibited an interconnected porous structure with a porosity greater than 80%, providing excellent fatigue resistance and withstanding 100 compression cycles, providing essential mechanical stability for early-stage tissue integration. It enabled sustained IBU release for up to 56 days (67 +/- 5 mug/mg), effectively modulating the immune microenvironment by reducing reactive oxygen species (ROS) production and promoting macrophage polarization. This immunomodulatory microenvironment synergistically enhanced the proliferation, migration, and fibrocartilaginous differentiation of bone marrow mesenchymal stem cells (BMSCs) under adverse conditions. In vivo, CSI-PE significantly alleviated intra-articular inflammation and facilitated high-quality tissue regeneration with well-organized collagen deposition while preventing cartilage degeneration after 8 weeks. Transcriptomic analysis further associated this regeneration with immune regulation and extracellular matrix remodeling pathways. This strategy effectively harmonizes mechanical stability with immune homeostasis, positioning CSI-PE as a promising candidate for meniscus tissue engineering.",
+        "autores": [
+            "Ding Y",
+            "Li C",
+            "Cai P",
+            "Sun B",
+            "Song L",
+            "Wu J"
+        ],
+        "journal": "Carbohydrate polymers"
+    },
+    {
+        "pmid": "42492727",
+        "titulo": "Mechanical sensing of fluid shear stress biphasically regulates chondrocyte metabolism and osteoarthritis progression: Implications for therapeutics.",
+        "abstract": "Articular cartilage homeostasis relies on chondrocytes to maintain extracellular matrix (ECM) integrity, with fluid shear stress (FSS) emerging as a critical regulator of chondrocyte function. Osteoarthritis (OA), a leading cause of global disability, is driven by abnormal mechanical loading, yet the dual role of FSS in joint health and disease remains incompletely defined, and existing reviews have not fully integrated its biphasic dose-effect boundaries, mechanotransduction networks, and translational pathways within a unified framework. To address this gap, we synthesize evidence that FSS exerts biphasic control over chondrocyte biology: physiological FSS, operationally approximated as low-to-moderate laminar shear stress within 0.5-10 Pa in many in vitro models, sustains cartilage homeostasis via anabolic pathways (ERK5, PI3K/Akt, AMPK) that promote ECM synthesis, cell proliferation, and cytoprotection; in contrast, pathological FSS, often exceeding approximately 10-15 Pa or occurring as prolonged continuous/turbulent shear or under inflammatory conditions, triggers catabolic and pro-inflammatory responses (NF-kappaB, JNK, Hippo/YAP) recapitulating OA phenotypes, including ECM degradation and chondrocyte apoptosis. Mechanotransduction of FSS involves conserved sensors (Ca(2+) channels, integrins, cytoskeleton) and extensive crosstalk between signaling networks and additional regulation by non-coding RNAs, thereby providing an integrated mechanosensory-to-transcriptional framework for interpreting FSS-dependent chondrocyte responses. Translating this duality, FSS-based strategies, from tissue engineering bioreactors to targeted inhibition of pathological pathways and mechanical interventions, hold promise for OA therapy, providing an integrated framework for clinical translation. However, context dependency of FSS effects, microenvironmental heterogeneity, and signaling redundancy remain barriers to clinical translation. Resolving these challenges via biomimetic models and multidisciplinary approaches will advance precision medicine for OA by harnessing FSS's therapeutic potential while mitigating its pathological contributions.",
+        "autores": [
+            "Wang P",
+            "Tang W",
+            "Mou Y",
+            "Wang X",
+            "Li W",
+            "Niloy NR",
+            "Xiao Z",
+            "Zhu D",
+            "Tian T",
+            "Huang X"
+        ],
+        "journal": "Progress in biophysics and molecular biology"
+    },
+    {
+        "pmid": "42487875",
+        "titulo": "Chondrogenic Potential of Periosteum-Derived Cells.",
+        "abstract": "INTRODUCTION: Successful bone regeneration after dental and craniofacial reconstruction can present a significant clinical challenge. In this study, we investigated whether the regenerative potential of human periosteum-derived stromal progenitor cells (PDCs) depends on their anatomical origin. METHODS: Paired periosteum samples were collected from jaw and appendicular bones (fibula, femur, or iliac crest) of five donors and expanded in a xeno-free, platelet lysate-supplemented medium. All cultures exhibited a typical fibroblastic morphology and a uniform stromal immunophenotype (>/=95% CD73/90/105 and </=2% CD45/14/19/HLA-DR). PDCs were tested in a 3D cartilage disc formation assay after seeding on collagen-coated transwell inserts or on transferrable porcine collagen membranes. RESULTS: Appendicular-derived PDCs consistently formed stable, cartilage-like 3D discs with a mean weight of 14.7 mg and a range of 8.8-23.6 mg, whereas jaw-derived PDCs produced contracted, irregular aggregates. Histological and molecular analyses confirmed greater proteoglycan deposition and higher COL2A1 expression in appendicular-derived PDCs, indicating superior intrinsic chondrogenic potential. Culturing jaw-derived PDCs on porcine collagen membranes did not enhance their differentiation capacity. CONCLUSION: Our findings demonstrate that the chondrogenic potential of PDCs is strongly determined by their anatomical origin. Therefore, selecting the appropriate periosteal source, combined with optimized biomaterials, is crucial for achieving predictable and efficient bone regeneration.",
+        "autores": [
+            "Hochmann S",
+            "Brachtl G",
+            "Poupardin R",
+            "Hoog A",
+            "Mittermeir M",
+            "Raninger AM",
+            "Schallmoser K",
+            "Wittig J",
+            "Textor M",
+            "Geissler S",
+            "Gaggl A",
+            "Strunk D"
+        ],
+        "journal": "Transfusion medicine and hemotherapy : offizielles Organ der Deutschen Gesellschaft fur Transfusionsmedizin und Immunhamatologie"
+    },
+    {
+        "pmid": "42484720",
+        "titulo": "Tissue engineering of articular cartilage using nasal chondrocytes on alginate-chitosan-based composite scaffolds.",
+        "abstract": "Articular cartilage defects present a significant clinical challenge due to the tissue's limited self-repair capacity. Tissue-engineered scaffolds that support cell survival, phenotype maintenance, and extracellular matrix (ECM) formation offer a promising strategy for restoring hyaline cartilage. In this study, we synthesized a composite scaffold composed of naturally derived biomaterials alginate and chitosan (AC), and a variant supplemented with type II collagen (CAC), and evaluated their pro-chondrogenic potential. Rabbit nasal septal chondrocytes (NSCs) were selected as the cellular component because of their high proliferative capacity and phenotypic stability. NSCs were seeded on to AC and CAC scaffolds and cultured for up to six weeks. Cell presence and distribution, histological morphology, ECM deposition, chondrogenic marker expression, and mechanical properties were assessed. Live/Dead imaging demonstrated sustained live-cell presence in both scaffold-types across all time-points. Histological analysis confirmed cellular infiltration into the scaffold interior, and Saf-O staining showed pericellular red staining at later time -points, suggestive of matrix deposition. Immunohistochemistry revealed increased staining over time of Sox9, aggrecan, and type II collagen, with CAC scaffolds exhibiting earlier temporal changes in aggrecan and type II collagen expression. Mechanical testing of cellular AC scaffolds showed a 15-fold increase in stiffness post-culture. These findings suggest that AC-based scaffolds, provide a supportive microenvironment for NSCs to infiltrate and express key chondrogenic markers. This composite system represents a simple and adaptable platform with potential utility for engineering cartilage.",
+        "autores": [
+            "Swami P",
+            "Goldman Z",
+            "Alba B",
+            "Andriamifidy HF",
+            "Liang H",
+            "Haque S",
+            "Pandey S",
+            "Khan A",
+            "Grande DA"
+        ],
+        "journal": "Cell and tissue banking"
+    },
+    {
+        "pmid": "42480309",
+        "titulo": "Seed-derived mucilage polysaccharides as biomaterials for in vivo tissue regeneration: A systematic review.",
+        "abstract": "Chronic wounds, bone defects, and cartilage injuries represent persistent clinical challenges requiring biomaterial platforms that actively regulate inflammation, oxidative stress, angiogenesis, and extracellular matrix remodeling. Conventional synthetic dressings often provide limited biological activity in these contexts. Seed-derived mucilages - polysaccharide-rich hydrocolloids obtained from chia (Salvia hispanica), flaxseed (Linum usitatissimum), fenugreek (Trigonella foenum-graecum), psyllium (Plantago ovata), guar (Cyamopsis tetragonoloba), quince (Cydonia oblonga) etc. - have emerged as biocompatible, biodegradable, and chemically versatile platforms for tissue engineering. This systematic review, conducted according to PRISMA 2020 guidelines, synthesized in vivo evidence on seed-derived mucilage-based biomaterials across wound healing, bone repair, cartilage regeneration, and related applications. PubMed, Scopus, and Web of Science Core Collection were searched for original in vivo experimental studies published in English between 2020 and 2026. Eligible studies reported at least one measurable regenerative outcome. Data were extracted independently by two reviewers, and methodological quality was assessed using the SYRCLE Risk of Bias tool. Forty-three studies were included. Hydrogels were the dominant biomaterial format, followed by films, scaffolds, sponges, nanoparticle systems, and bilayer or Janus composites. Included systems generally improved wound closure, re-epithelialization, collagen deposition, angiogenesis, antioxidant defense, and inflammatory regulation. However, most studies used small animals with short follow-up periods, and many incorporated nanoparticles or bioactive agents, limiting attribution of efficacy to the mucilage matrix alone. Risk of bias was predominantly unclear due to insufficient reporting of randomization and blinding. Blank mucilage controls, standardized characterization, long-term biosafety data, and clinically relevant models are essential prerequisites for translational progress.",
+        "autores": [
+            "Ozsezer G",
+            "Erdal E",
+            "Tosunoglu BD",
+            "Arslan YE"
+        ],
+        "journal": "Biomaterials advances"
+    },
+    {
+        "pmid": "42479012",
+        "titulo": "Cyclodextrin-based biomaterials for tissue regeneration: design strategies, biomedical applications, and translational insights.",
+        "abstract": "Cyclodextrins (CDs) have emerged as versatile building blocks for regenerative biomaterials owing to their unique host-guest chemistry, biocompatibility, and structural tunability. Beyond their traditional role as pharmaceutical excipients, CDs enable the design of multifunctional platforms capable of controlled therapeutic delivery, biomolecule stabilization, and microenvironment-responsive behavior. This review provides a comprehensive overview of CD-based biomaterials for tissue regeneration, covering their structural features, functionalization strategies, and fabrication into hydrogels, nanoparticles, scaffolds, composite systems, and stimuli-responsive platforms. Particular emphasis is placed on the mechanisms through which CD-based materials regulate therapeutic release, modulate cellular responses, and support tissue repair across bone, cartilage, cardiac, neural, hepatic, skin, and ocular applications. This review further critically discusses safety considerations, regulatory challenges, and translational barriers that currently limit clinical adoption. Emerging opportunities, including personalized regenerative medicine, 3D/4D bioprinting, and AI-assisted biomaterial design, are highlighted as promising directions for the development of next-generation regenerative therapies. Collectively, CD-based biomaterials represent a rapidly evolving platform with significant potential to advance tissue engineering and clinical regeneration.",
+        "autores": [
+            "Kanaujiya S",
+            "Pandey G",
+            "Kumar A",
+            "Arya DK",
+            "Pandey P",
+            "Subhashchandra GK",
+            "Verma M",
+            "Yadav D",
+            "Srivastava S",
+            "Rajinikanth PS"
+        ],
+        "journal": "Journal of materials chemistry. B"
+    },
+    {
+        "pmid": "42472184",
+        "titulo": "Large-Scale Production of Secretome From Human Dental Pulp Stem Cells for Articular Cartilage Regeneration.",
+        "abstract": "INTRODUCTION: Articular cartilage degeneration can lead to a progressive loss of joint function and, eventually, total joint failure. The use of mesenchymal stem cells (MSCs) for cartilage regeneration has proven effective; however, the difficulty of their clinical application has prompted research into other strategies, such as using MSC secretome instead of cells themselves. Our aim was to generate a culture system to obtain large amounts of MSC secretome with a controlled and known composition and the potential to induce articular cartilage regeneration. METHODS: Human dental pulp stem cells (hDPSCs) embedded in alginate/agarose beads were cultured in a bioreactor with constant agitation and periodic culture medium exchange. The secretome was collected and characterized according to known chondral markers (TGF-beta1, SERPINE1, miR-140, miR-675, miR-23a, miR-204, miR-211, and miR-337-5p). Metabolomic and proteomic analyses were carried out for detailed characterization of the collected secretome. The chondrogenic potential of the collected secretome was tested in an in vitro model developed using human primary chondrocytes cultured in 3D on alginate-agarose scaffolds. RESULTS: Our system allowed us to obtain 1200 mL of secretome from intensive cultures of hDPSCs. The cells cultured on the platform remained viable and in an active anabolic state, secreting large amounts of prochondrogenic mediators. Variability between batches of secretome was low, and the collected secretome induced primary chondrocyte differentiation in vitro. CONCLUSIONS: Genomic, metabolomic, and proteomic data indicate that hDPSCs on the platform proliferate and acquire a chondrocyte-like phenotype. These cells secrete mediators that define a microenvironment favorable for chondral regeneration. This is further supported by evidence found in the in vitro differentiation model. Our platform allows the production of large volumes of secretome with controlled composition and chondrogenic induction potential. This is a necessary preclinical study for the subsequent analysis of the secretome obtained using in vivo experimental models.",
+        "autores": [
+            "Bravo-Baranda L",
+            "Milian L",
+            "Sancho-Tello M",
+            "Llop-Miguel M",
+            "Monleon-Guinot I",
+            "Martinez-Ramos C",
+            "Morales-Tatay JM",
+            "Minguez-Rey MF",
+            "Mata M"
+        ],
+        "journal": "Stem cells international"
+    },
+    {
+        "pmid": "42452946",
+        "titulo": "Multifunctional Integrated Hydrogels for Tissue Regeneration and Repair.",
+        "abstract": "Multifunctional integrated hydrogels have emerged as advanced biomaterials that integrate diverse functional properties, including bioactivity, mechanical adaptability, controlled drug release, and electrical/magnetic responsiveness, exhibiting substantial potential in tissue regeneration and repair. These hydrogels provide a versatile platform to mimic the complex microenvironment of native tissues, thereby facilitating cell proliferation, differentiation, and tissue remodeling. Despite rapid progress in their design and development, optimizing performance for specific tissues (e.g., bone, cartilage, skin, nerve, myocardium) remains challenging. Current research focuses on innovative design strategies and the incorporation of key functional modules to tailor hydrogels for targeted regenerative applications. Moreover, translating these materials from bench to bedside requires overcoming barriers related to biocompatibility, scalability, regulatory approval, and long-term functional stability. This review comprehensively summarizes recent advances in multifunctional integrated hydrogels, highlights their applications across different tissue regeneration scenarios, and critically evaluates translational challenges. By synthesizing cutting-edge findings, this work aims to guide the development of next-generation smart tissue engineering scaffolds and accelerate their clinical adoption, ultimately advancing regenerative medicine.",
+        "autores": [
+            "Liu Y"
+        ],
+        "journal": "Tissue engineering. Part B, Reviews"
+    },
+    {
+        "pmid": "42452101",
+        "titulo": "Chitosan and Chitin-Derived Biomaterials in Orthopedics: A Structured Narrative Review of Polymer Design, Quantitative Performance, and Clinical Translation.",
+        "abstract": "Chitosan and chitin-derived biomaterials, including native chitosan and chemically modified derivatives, have been widely investigated across orthopedic tissue engineering, implant functionalization, infection control, local delivery, and interface repair, but the evidence is dispersed across heterogeneous formats and indications. This single-author structured narrative review synthesizes 258 unique publications and interprets chitosan through a polymer design, quantitative performance, and clinical translation framework. Literature was identified (January-May 2026) using PubMed/MEDLINE as the primary database, with targeted verification in Web of Science, Scopus, and Google Scholar; no formal risk-of-bias or certainty grading was performed. Chitosan was studied as scaffolds, hydrogels, coatings, nanoparticles, microspheres, fibers, bioadhesives, bone-cement additives, cartilage adjuncts, tendon-to-bone systems, and intervertebral disk biomaterials. The highest human clinical evidence supported BST-CarGel/chitosan-blood implant augmentation of knee marrow stimulation, where randomized, 5-year, and biopsy data favored structural repair over microfracture alone; most other applications-bone regeneration, coatings, osteomyelitis hydrogels, bone cements, tendon/rotator cuff systems, and disk biomaterials-remain preclinical or translational-preclinical. Chitosan should be interpreted as a tunable polymer platform, not a single material; translation requires chemistry-defined formulation, indication-specific mechanical qualification, clinically relevant comparators, and standardized reporting.",
+        "autores": [
+            "Yapici F"
+        ],
+        "journal": "Polymers"
+    }
+]

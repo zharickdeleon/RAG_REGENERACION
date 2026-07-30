@@ -1,0 +1,16 @@
+# Entorno virtual
+.venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Variables privadas
+.env
+
+# Base vectorial generada
+chroma_db/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
